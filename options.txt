@@ -134,7 +134,6 @@ key_key.betterquesting.quests:27
 key_key.party:0
 key_key.next:0
 key_key.prev:0
-key_cos.key.openCosArmorInventory:46
 key_key.openCompendium:26
 key_key_ironbackpacks_openbackpack:0
 key_key_ironbackpacks_equipbackpack:0
@@ -150,15 +149,6 @@ key_bs.menu:0
 key_key.dss.activate.desc:45
 key_key.dss.next.desc:15
 key_key.dss.skills_gui.desc:25
-key_key.littletiles.rotateup:0
-key_key.littletiles.rotatedown:0
-key_key.littletiles.rotateright:0
-key_key.littletiles.rotateleft:0
-key_key.littletiles.flip:0
-key_key.littletiles.mark:0
-key_key.littletiles.tool_config:0
-key_key.littletiles.undo_placement:0
-key_key.littletiles.redo_placement:0
 key_key.mw_open_gui:50
 key_key.mw_new_marker:0
 key_key.mw_next_map_mode:49
