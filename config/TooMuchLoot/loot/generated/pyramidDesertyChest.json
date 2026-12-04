@@ -261,13 +261,6 @@
       "weight": 1,
       "count_min": 1,
       "count_max": 1
-    },
-    {
-      "item": "ExtraUtilities:divisionSigil",
-      "damage": 0,
-      "weight": 3,
-      "count_min": 1,
-      "count_max": 1
     }
   ]
 }

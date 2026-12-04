@@ -284,13 +284,6 @@
       "count_max": 1
     },
     {
-      "item": "ExtraUtilities:divisionSigil",
-      "damage": 0,
-      "weight": 2,
-      "count_min": 1,
-      "count_max": 1
-    },
-    {
       "item": "ExtraUtilities:plant/ender_lilly",
       "damage": 0,
       "weight": 5,
