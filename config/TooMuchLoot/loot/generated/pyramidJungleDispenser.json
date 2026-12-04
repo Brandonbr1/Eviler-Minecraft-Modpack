@@ -1,0 +1,63 @@
+{
+  "category": "pyramidJungleDispenser",
+  "count_min": 2,
+  "count_max": 2,
+  "loot": [
+    {
+      "item": "minecraft:arrow",
+      "damage": 0,
+      "weight": 30,
+      "count_min": 2,
+      "count_max": 7
+    },
+    {
+      "item": "weaponmod:bolt",
+      "damage": 0,
+      "weight": 30,
+      "count_min": 2,
+      "count_max": 7
+    },
+    {
+      "item": "weaponmod:bullet",
+      "damage": 0,
+      "weight": 30,
+      "count_min": 2,
+      "count_max": 7
+    },
+    {
+      "item": "weaponmod:shot",
+      "damage": 0,
+      "weight": 30,
+      "count_min": 2,
+      "count_max": 7
+    },
+    {
+      "item": "weaponmod:dart",
+      "damage": 3,
+      "weight": 8,
+      "count_min": 2,
+      "count_max": 7
+    },
+    {
+      "item": "weaponmod:dart",
+      "damage": 2,
+      "weight": 8,
+      "count_min": 2,
+      "count_max": 7
+    },
+    {
+      "item": "weaponmod:dart",
+      "damage": 1,
+      "weight": 8,
+      "count_min": 2,
+      "count_max": 7
+    },
+    {
+      "item": "weaponmod:dart",
+      "damage": 0,
+      "weight": 8,
+      "count_min": 2,
+      "count_max": 7
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "category": "strongholdLibrary",
+  "count_min": 1,
+  "count_max": 5,
+  "loot": [
+    {
+      "item": "minecraft:book",
+      "damage": 0,
+      "weight": 20,
+      "count_min": 1,
+      "count_max": 3
+    },
+    {
+      "item": "minecraft:paper",
+      "damage": 0,
+      "weight": 20,
+      "count_min": 2,
+      "count_max": 7
+    },
+    {
+      "item": "minecraft:map",
+      "damage": 0,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "minecraft:compass",
+      "damage": 0,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "damage": 0,
+      "weight": 2,
+      "count_min": 1,
+      "count_max": 5
+    },
+    {
+      "item": "TragicMC:cooldownDefuse",
+      "damage": 0,
+      "weight": 5,
+      "count_min": 1,
+      "count_max": 3
+    },
+    {
+      "item": "HardcoreEnderExpansion:adventurers_diary",
+      "damage": 0,
+      "weight": 8,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "HardcoreEnderExpansion:temple_caller",
+      "damage": 0,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "HardcoreEnderExpansion:knowledge_note",
+      "damage": 0,
+      "weight": 9,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "dynamicswordskills:skillorb",
+      "damage": 0,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "dynamicswordskills:skillorb",
+      "damage": 5,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "dynamicswordskills:skillorb",
+      "damage": 10,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "dynamicswordskills:skillorb",
+      "damage": 4,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "dynamicswordskills:skillorb",
+      "damage": 9,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "dynamicswordskills:skillorb",
+      "damage": 3,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "dynamicswordskills:skillorb",
+      "damage": 8,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "dynamicswordskills:skillorb",
+      "damage": 2,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "dynamicswordskills:skillorb",
+      "damage": 7,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "dynamicswordskills:skillorb",
+      "damage": 13,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "dynamicswordskills:skillorb",
+      "damage": 1,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "dynamicswordskills:skillorb",
+      "damage": 6,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "dynamicswordskills:skillorb",
+      "damage": 12,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "dynamicswordskills:skillorb",
+      "damage": 11,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "dynamicswordskills:skill_sword_wood",
+      "damage": 0,
+      "weight": 2,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "dynamicswordskills:skill_sword_stone",
+      "damage": 0,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "dynamicswordskills:skill_sword_gold",
+      "damage": 0,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "dynamicswordskills:skill_sword_iron",
+      "damage": 0,
+      "weight": 2,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "dynamicswordskills:skill_sword_diamond",
+      "damage": 0,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    }
+  ]
+}

@@ -149,14 +149,7 @@ key_bs.menu:0
 key_key.dss.activate.desc:45
 key_key.dss.next.desc:15
 key_key.dss.skills_gui.desc:25
-key_key.mw_open_gui:50
-key_key.mw_new_marker:0
-key_key.mw_next_map_mode:49
-key_key.mw_next_marker_group:0
-key_key.mw_teleport:0
-key_key.mw_zoom_in:201
-key_key.mw_zoom_out:209
-key_key.mw_underground_mode:0
+key_Open Mobs Info GUI:0
 key_key.fart.desc:0
 key_key.climb:29
 key_key.config.toggle:67
@@ -164,7 +157,29 @@ key_key.speed.increase:23
 key_key.speed.decrease:24
 key_Special Use:19
 key_Open Amulet Gui:21
+key_gui.xaero_switch_waypoint_set:0
+key_gui.xaero_instant_waypoint:78
+key_gui.xaero_toggle_slime:0
+key_gui.xaero_toggle_grid:0
+key_gui.xaero_toggle_waypoints:0
+key_gui.xaero_toggle_map_waypoints:0
+key_gui.xaero_toggle_map:0
+key_gui.xaero_enlarge_map:44
+key_gui.xaero_waypoints_key:22
+key_gui.xaero_zoom_in:0
+key_gui.xaero_zoom_out:0
+key_gui.xaero_new_waypoint:48
+key_gui.xaero_display_all_sets:0
+key_gui.xaero_toggle_light_overlay:0
+key_gui.xaero_minimap_settings:21
+key_gui.xaero_open_map:50
+key_gui.xaero_open_settings:40
+key_gui.xaero_map_zoom_in:0
+key_gui.xaero_map_zoom_out:0
+key_gui.xaero_quick_confirm:54
 key_key.fastBlockPlacing.desc:0
+key_key.portaitreposition:52
+key_nei.options.keys.gui.xu_ping:20
 soundCategory_master:1.0
 soundCategory_music:1.0
 soundCategory_record:1.0
@@ -174,4 +189,3 @@ soundCategory_hostile:1.0
 soundCategory_neutral:1.0
 soundCategory_player:1.0
 soundCategory_ambient:1.0
-key_nei.options.keys.gui.xu_ping:20

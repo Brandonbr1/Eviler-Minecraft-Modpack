@@ -1,0 +1,98 @@
+{
+  "category": "DeadlyWorld.towerChest",
+  "count_min": 2,
+  "count_max": 5,
+  "loot": [
+    {
+      "item": "minecraft:torch",
+      "damage": 0,
+      "weight": 10,
+      "count_min": 4,
+      "count_max": 12
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "damage": 0,
+      "weight": 5,
+      "count_min": 1,
+      "count_max": 3
+    },
+    {
+      "item": "minecraft:gold_nugget",
+      "damage": 0,
+      "weight": 5,
+      "count_min": 4,
+      "count_max": 9
+    },
+    {
+      "item": "minecraft:flint",
+      "damage": 0,
+      "weight": 10,
+      "count_min": 1,
+      "count_max": 5
+    },
+    {
+      "item": "minecraft:feather",
+      "damage": 0,
+      "weight": 10,
+      "count_min": 1,
+      "count_max": 5
+    },
+    {
+      "item": "minecraft:bread",
+      "damage": 0,
+      "weight": 10,
+      "count_min": 1,
+      "count_max": 3
+    },
+    {
+      "item": "minecraft:arrow",
+      "damage": 0,
+      "weight": 20,
+      "count_min": 4,
+      "count_max": 12
+    },
+    {
+      "item": "minecraft:bow",
+      "damage": 0,
+      "weight": 2,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "minecraft:fire_charge",
+      "damage": 0,
+      "weight": 5,
+      "count_min": 1,
+      "count_max": 5
+    },
+    {
+      "item": "minecraft:flint_and_steel",
+      "damage": 0,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "minecraft:slime_ball",
+      "damage": 0,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 3
+    },
+    {
+      "item": "minecraft:bucket",
+      "damage": 0,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "damage": 0,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    }
+  ]
+}

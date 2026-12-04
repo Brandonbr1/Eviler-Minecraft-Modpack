@@ -1,0 +1,105 @@
+{
+  "category": "DeadlyWorld.silverfishNestChest",
+  "count_min": 1,
+  "count_max": 6,
+  "loot": [
+    {
+      "item": "minecraft:torch",
+      "damage": 0,
+      "weight": 10,
+      "count_min": 4,
+      "count_max": 12
+    },
+    {
+      "item": "minecraft:wheat_seeds",
+      "damage": 0,
+      "weight": 3,
+      "count_min": 1,
+      "count_max": 3
+    },
+    {
+      "item": "minecraft:pumpkin_seeds",
+      "damage": 0,
+      "weight": 3,
+      "count_min": 1,
+      "count_max": 3
+    },
+    {
+      "item": "minecraft:melon_seeds",
+      "damage": 0,
+      "weight": 3,
+      "count_min": 1,
+      "count_max": 3
+    },
+    {
+      "item": "minecraft:dye",
+      "damage": 3,
+      "weight": 3,
+      "count_min": 1,
+      "count_max": 3
+    },
+    {
+      "item": "minecraft:gold_nugget",
+      "damage": 0,
+      "weight": 5,
+      "count_min": 4,
+      "count_max": 9
+    },
+    {
+      "item": "minecraft:bone",
+      "damage": 0,
+      "weight": 15,
+      "count_min": 4,
+      "count_max": 6
+    },
+    {
+      "item": "minecraft:dye",
+      "damage": 15,
+      "weight": 20,
+      "count_min": 8,
+      "count_max": 14
+    },
+    {
+      "item": "minecraft:rotten_flesh",
+      "damage": 0,
+      "weight": 20,
+      "count_min": 3,
+      "count_max": 7
+    },
+    {
+      "item": "minecraft:string",
+      "damage": 0,
+      "weight": 10,
+      "count_min": 4,
+      "count_max": 6
+    },
+    {
+      "item": "minecraft:gunpowder",
+      "damage": 0,
+      "weight": 10,
+      "count_min": 4,
+      "count_max": 6
+    },
+    {
+      "item": "minecraft:slime_ball",
+      "damage": 0,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 3
+    },
+    {
+      "item": "minecraft:bucket",
+      "damage": 0,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "damage": 0,
+      "weight": 1,
+      "count_min": 1,
+      "count_max": 1
+    }
+  ]
+}
